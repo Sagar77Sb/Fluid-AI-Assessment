@@ -1,0 +1,32 @@
+[
+  {
+    "lr_no": "LR123",
+    "customer": "ACME",
+    "origin": "Delhi",
+    "destination": "Mumbai",
+    "status": "Delayed",
+    "delay_days": 2,
+    "last_scan": "Mumbai Hub",
+    "eta": "Tomorrow EOD"
+  },
+  {
+    "lr_no": "LR455",
+    "customer": "BLUE STAR",
+    "origin": "Pune",
+    "destination": "Bengaluru",
+    "status": "In Transit",
+    "delay_days": 0,
+    "last_scan": "Pune Hub",
+    "eta": "Today EOD"
+  },
+  {
+    "lr_no": "LR990",
+    "customer": "ACME",
+    "origin": "Ahmedabad",
+    "destination": "Chennai",
+    "status": "Delivered",
+    "delay_days": 0,
+    "last_scan": "Chennai Delivery Branch",
+    "eta": "Delivered"
+  }
+]

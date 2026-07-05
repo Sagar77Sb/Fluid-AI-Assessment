@@ -1,0 +1,29 @@
+[
+  {
+    "emp_code": "32444",
+    "name": "Rahul Sharma",
+    "department": "Operations",
+    "branch": "DEL",
+    "role": "Regional Operations Manager",
+    "email": "rahul.sharma@example.com",
+    "status": "ACTIVE"
+  },
+  {
+    "emp_code": "48142",
+    "name": "Khushi Verma",
+    "department": "Finance",
+    "branch": "GGM",
+    "role": "Finance Executive",
+    "email": "khushi.verma@example.com",
+    "status": "ACTIVE"
+  },
+  {
+    "emp_code": "5015",
+    "name": "Amit Kumar",
+    "department": "IT",
+    "branch": "MUM",
+    "role": "Software Engineer",
+    "email": "amit.kumar@example.com",
+    "status": "ACTIVE"
+  }
+]

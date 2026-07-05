@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kb-delay-001",
+    "title": "Delayed Shipment Complaint SOP",
+    "category": "shipment_delay",
+    "content": "For delayed shipment complaints, verify the docket/LR number, check last known scan, identify current branch or hub, capture customer impact, create a priority ticket when delay exceeds 24 hours, and share an ETA update with the customer. Escalate to regional operations when delay exceeds 48 hours."
+  },
+  {
+    "id": "kb-pod-002",
+    "title": "POD Availability Process",
+    "category": "pod",
+    "content": "Proof of Delivery requests should be checked against the delivery status. If delivered, fetch the POD image or delivery confirmation. If POD is missing after delivery, create a document follow-up ticket for the delivery branch."
+  },
+  {
+    "id": "kb-rate-003",
+    "title": "Freight Rate Query Guidance",
+    "category": "freight_rate",
+    "content": "For freight rate questions, collect origin, destination, weight, package count, customer code, service type, and billing branch. Rate confirmation should use approved contract or tariff data before sharing any commercial commitment."
+  },
+  {
+    "id": "kb-claim-004",
+    "title": "Damage and Shortage Claim SOP",
+    "category": "claims",
+    "content": "Damage or shortage claims require shipment number, invoice copy, delivery remarks, photographs, claim amount, and customer confirmation. Claims should be routed to the claims desk and linked with delivery exception records."
+  },
+  {
+    "id": "kb-security-005",
+    "title": "Enterprise Assistant Security Rule",
+    "category": "security",
+    "content": "The assistant must not expose secrets, passwords, API keys, database credentials, or unrestricted SQL. It should only call approved tools and return role-safe business information."
+  }
+]
